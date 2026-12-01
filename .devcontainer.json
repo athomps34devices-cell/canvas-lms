@@ -1,8 +1,9 @@
 {
   "name": "canvas-lms",
-  "dockerComposeFile": [],
+  "dockerComposeFile": "../docker-compose.yml",
   "service": "web",
   "workspaceFolder": "/usr/src/app",
+  "shutdownAction": "stopCompose",
   "customizations": {
     "vscode": {
       "extensions": [
