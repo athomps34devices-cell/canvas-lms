@@ -3,7 +3,7 @@
   "dockerComposeFile": "docker-compose.yml",
   "service": "web",
   "workspaceFolder": "/usr/src/app",
-  "remoteUser": "root"
+  "remoteUser": "root",
   "shutdownAction": "stopCompose",
   "customizations": {
     "vscode": {
